@@ -1,0 +1,21 @@
+{
+  "name": "دعمي | DAAMI",
+  "short_name": "دعمي",
+  "description": "منصة ذكية لتدبير القسم والدعم التربوي",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f7fa",
+  "theme_color": "#123c62",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "ar",
+  "dir": "rtl"
+}
